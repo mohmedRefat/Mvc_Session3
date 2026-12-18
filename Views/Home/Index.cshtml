@@ -1,0 +1,32 @@
+@model AnalyticsViewModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="page-head">
+    <div>
+        <h1 class="page-title">Dashboard</h1>
+        <p class="page-sub">A quick look at the gym today.</p>
+    </div>
+</div>
+
+<div class="stat-grid">
+    <div class="card-r stat-card">
+        <div class="stat-number">@Model.TotalMembers</div>
+        <div class="stat-label">Members</div>
+        <div class="field-hint">@Model.ActiveMembers active (@Model.ActiveMembersPercentage%)</div>
+    </div>
+    <div class="card-r stat-card">
+        <div class="stat-number">@Model.TotalTrainers</div>
+        <div class="stat-label">Trainers</div>
+    </div>
+    <div class="card-r stat-card">
+        <div class="stat-number">@Model.ActivePlans</div>
+        <div class="stat-label">Active plans</div>
+    </div>
+    <div class="card-r stat-card">
+        <div class="stat-number">@Model.TotalSessions</div>
+        <div class="stat-label">Sessions</div>
+        <div class="field-hint">@Model.UpcomingSessions upcoming · @Model.OngoingSessions ongoing · @Model.CompletedSessions completed</div>
+    </div>
+</div>
