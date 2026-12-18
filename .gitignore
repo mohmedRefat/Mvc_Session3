@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+appsettings.Local.json
+publish/
+*.dll
+*.pdb

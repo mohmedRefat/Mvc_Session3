@@ -1,0 +1,49 @@
+@{
+    ViewData["Title"] = "Binding";
+}
+
+<div class="page-head">
+    <div>
+        <h1 class="page-title">Binding</h1>
+        <p class="page-sub">Different ways to send data to an action.</p>
+    </div>
+</div>
+
+<form asp-action="Simple" method="get" class="card-r form-card">
+    <h2 class="form-section-title">Simple (query string)</h2>
+    <div class="form-grid">
+        <div class="field">
+            <label>Name</label>
+            <input type="text" name="name" class="input-r" />
+        </div>
+        <div class="field">
+            <label>Age</label>
+            <input type="number" name="age" class="input-r" />
+        </div>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn-r btn-primary-r">Send</button>
+    </div>
+</form>
+
+<form asp-action="Create" method="post" class="card-r form-card" style="margin-top:16px">
+    <h2 class="form-section-title">Add a plan (form)</h2>
+    <div class="form-grid">
+        <div class="field">
+            <label>Plan name</label>
+            <input type="text" name="Name" class="input-r" />
+        </div>
+        <div class="field">
+            <label>Price</label>
+            <input type="number" name="Price" class="input-r" />
+        </div>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn-r btn-primary-r">Add</button>
+    </div>
+</form>
+
+<p style="margin-top:16px">
+    <a asp-action="ById" asp-route-id="5">By id</a> |
+    <a href="/Binding/Mixed/5?name=Ali">Mixed</a>
+</p>
